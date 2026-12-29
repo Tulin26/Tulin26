@@ -9,7 +9,7 @@ Crio sites e sistemas web, da tela ao banco de dados. Aqui estão projetos no ar
     <td width="50%" valign="top">
       <a href="https://github.com/Tulin26/GoGreen"><img src="img/gogreen.png" alt="Mapa de rotas do GoGreen"></a>
       <h3><a href="https://github.com/Tulin26/GoGreen">🌱 GoGreen</a></h3>
-      <p>Compara a pé, bike, ônibus e carro por tempo, custo e CO₂ em Araçatuba-SP. Projeto da Fatec Araçatuba.</p>
+      <p>Compara a pé, bike, ônibus e carro por tempo, custo e CO₂ em Araçatuba-SP. Projeto em grupo da Fatec Araçatuba.</p>
       <p><code>JavaScript</code> <code>Leaflet</code> <code>PostgreSQL</code></p>
       <p><a href="https://vaiverde.vercel.app"><b>Ver no ar →</b></a></p>
     </td>
