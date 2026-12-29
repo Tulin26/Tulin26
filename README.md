@@ -1,6 +1,6 @@
 <img src="img/capa.svg" alt="Tulin26, desenvolvimento web full stack" width="100%">
 
-Crio sites e sistemas web, da tela ao banco de dados. Aqui estão projetos no ar para restaurantes, mobilidade urbana, finanças e gestão de vendas.
+Crio sites e sistemas web, da tela ao banco de dados. Aqui estão projetos para restaurantes, mobilidade urbana, finanças e gestão de vendas.
 
 ## 🚀 Projetos no ar
 
@@ -43,7 +43,7 @@ Crio sites e sistemas web, da tela ao banco de dados. Aqui estão projetos no ar
 
 | Projeto | O que é | Tecnologias |
 |---|---|---|
-| [⚽ FutDraft](https://github.com/Tulin26/FutDraft) | Copa de futebol online com draft, para jogar com os amigos | React, Supabase |
+| [⚽ FutDraft](https://github.com/Tulin26/FutDraft) | Copa de futebol online com draft, para jogar com os amigos (em parceria) | React, Supabase |
 | [💰 Dashboard Financeiro](https://github.com/Tulin26/Dashboard-Financeiro) | Finanças pessoais com importação bancária e categorias automáticas | Next.js, Prisma, PostgreSQL |
 | [🎟️ Ticketeira](https://github.com/Tulin26/ticketeira) | Base para SaaS com organizações, permissões e assinaturas | Next.js, Supabase, Stripe |
 | [🤖 Escritório de IA](https://github.com/Tulin26/escritorio-ia) | Painel em pixel art para coordenar agentes de IA com aprovação humana | Node.js, JavaScript |
