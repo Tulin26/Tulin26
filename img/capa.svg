@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-label="Tulin26, desenvolvimento web full stack">
+  <defs>
+    <linearGradient id="fundo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1622"/><stop offset="1" stop-color="#12324a"/></linearGradient>
+    <pattern id="pontos" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#4ab0d9" opacity=".22"/></pattern>
+  </defs>
+  <rect width="1200" height="320" rx="20" fill="url(#fundo)"/>
+  <rect width="1200" height="320" rx="20" fill="url(#pontos)"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="70" y="150" font-size="76" font-weight="700" fill="#ffffff">Tulin26</text>
+    <text x="72" y="200" font-size="29" fill="#8fd3f0">Desenvolvimento web full stack</text>
+    <rect x="72" y="228" width="90" height="5" rx="2.5" fill="#4ab0d9"/>
+  </g>
+  <g transform="translate(720 58)">
+    <rect width="410" height="204" rx="14" fill="#08111a" stroke="#29526b"/>
+    <circle cx="26" cy="25" r="6" fill="#ff5f57"/><circle cx="47" cy="25" r="6" fill="#febc2e"/><circle cx="68" cy="25" r="6" fill="#28c840"/>
+    <g font-family="Consolas, Menlo, monospace" font-size="19">
+      <text x="26" y="76" xml:space="preserve"><tspan fill="#c792ea">const</tspan><tspan fill="#ffffff"> projeto = {</tspan></text>
+      <text x="26" y="106" xml:space="preserve"><tspan fill="#8fd3f0">  front:</tspan><tspan fill="#c3e88d"> 'React e Next.js'</tspan><tspan fill="#ffffff">,</tspan></text>
+      <text x="26" y="136" xml:space="preserve"><tspan fill="#8fd3f0">  banco:</tspan><tspan fill="#c3e88d"> 'PostgreSQL'</tspan><tspan fill="#ffffff">,</tspan></text>
+      <text x="26" y="166" xml:space="preserve"><tspan fill="#8fd3f0">  noAr:</tspan><tspan fill="#f78c6c"> true</tspan></text>
+      <text x="26" y="190" fill="#ffffff">}</text>
+    </g>
+  </g>
+</svg>
